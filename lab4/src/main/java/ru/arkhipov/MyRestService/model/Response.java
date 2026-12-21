@@ -11,10 +11,10 @@ import lombok.NoArgsConstructor;
 @Builder
 public class Response {
 
-    private String code;
-    private String errorCode;
-    private String errorMessage;
+    private String uid;
     private String operationUid;
     private String systemTime;
-    private String uid;
+    private Codes code;
+    private ErrorCodes errorCode;
+    private ErrorMessages errorMessage;
 }
